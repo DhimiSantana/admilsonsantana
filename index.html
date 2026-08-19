@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 
 <head>
@@ -9,60 +10,49 @@
 
 <title>Admilson Santana | IT Infrastructure & Cybersecurity</title>
 
-<meta
-name="description"
-content="Admilson Santana - IT Infrastructure, Cybersecurity, Networks, Windows, Linux, Cisco and Information Technology."
->
+<meta name="description" content="Admilson Santana - IT Infrastructure, Cybersecurity, Networks, Windows, Linux, Cisco and Information Technology.">
 
 <style>
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{
-    scroll-behavior:smooth;
+html {
+    scroll-behavior: smooth;
 }
 
-body{
-
-    background:#070b10;
-
-    color:#d7e0e8;
-
-    font-family:
-    "Courier New",
-    Courier,
-    monospace;
-
-    line-height:1.7;
-
+body {
+    background: #070b10;
+    color: #d7e0e8;
+    font-family: "Courier New", Courier, monospace;
+    line-height: 1.7;
 }
 
-a{
-
-    color:#00ff9c;
-
-    text-decoration:none;
-
+a {
+    color: #00ff9c;
+    text-decoration: none;
 }
 
-a:hover{
-
-    color:#ffffff;
-
+a:hover {
+    color: #ffffff;
 }
 
-.container{
 
-    width:90%;
+/* =========================
+   CONTAINER
+========================= */
 
-    max-width:1150px;
-
-    margin:auto;
-
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
 }
 
 
@@ -70,135 +60,100 @@ a:hover{
    HEADER
 ========================= */
 
-header{
-
-    min-height:100vh;
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    padding:30px 0;
-
-    border-bottom:1px solid #1b2730;
-
+header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+    border-bottom: 1px solid #1b2730;
 }
 
-.terminal{
-
-    width:100%;
-
-    background:#0c1117;
-
-    border:1px solid #26343e;
-
-    border-radius:12px;
-
-    padding:40px;
-
-    box-shadow:
-    0 0 50px rgba(0,255,156,.07);
-
-}
-
-.terminal-bar{
-
-    display:flex;
-
-    gap:8px;
-
-    margin-bottom:35px;
-
-}
-
-.dot{
-
-    .dot{
-    width:12px;
-    height:12px;
-    border-radius:50%;
-}
-
-.dot:nth-child(1){
-    background:#ff5f57;
-    box-shadow:0 0 6px rgba(255,95,87,.5);
-}
-
-.dot:nth-child(2){
-    background:#febc2e;
-    box-shadow:0 0 6px rgba(254,188,46,.5);
-}
-
-.dot:nth-child(3){
-    background:#28c840;
-    box-shadow:0 0 6px rgba(40,200,64,.5);
+.terminal {
+    width: 100%;
+    background: #0c1117;
+    border: 1px solid #26343e;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 0 50px rgba(0, 255, 156, 0.07);
 }
 
 
-.prompt{
+/* =========================
+   MAC TERMINAL BUTTONS
+========================= */
 
-    color:#00ff9c;
-
-    margin-bottom:10px;
-
+.terminal-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 35px;
 }
 
-.name{
-
-    font-size:52px;
-
-    font-weight:bold;
-
-    color:#ffffff;
-
-    margin-bottom:5px;
-
+.dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
 }
 
-.role{
-
-    font-size:22px;
-
-    color:#00ff9c;
-
-    margin-bottom:25px;
-
+.dot:nth-child(1) {
+    background-color: #ff5f57;
+    box-shadow: 0 0 6px rgba(255, 95, 87, 0.5);
 }
 
-.intro{
-
-    max-width:850px;
-
-    font-family:Arial,sans-serif;
-
-    color:#aebbc6;
-
-    font-size:17px;
-
+.dot:nth-child(2) {
+    background-color: #febc2e;
+    box-shadow: 0 0 6px rgba(254, 188, 46, 0.5);
 }
 
-.cursor{
-
-    display:inline-block;
-
-    width:10px;
-
-    height:20px;
-
-    background:#00ff9c;
-
-    animation:blink 1s infinite;
-
+.dot:nth-child(3) {
+    background-color: #28c840;
+    box-shadow: 0 0 6px rgba(40, 200, 64, 0.5);
 }
 
-@keyframes blink{
 
-    50%{
-        opacity:0;
+/* =========================
+   TERMINAL HEADER
+========================= */
+
+.prompt {
+    color: #00ff9c;
+    margin-bottom: 10px;
+}
+
+.name {
+    font-size: 52px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.role {
+    font-size: 22px;
+    color: #00ff9c;
+    margin-bottom: 25px;
+}
+
+.intro {
+    max-width: 850px;
+    font-family: Arial, sans-serif;
+    color: #aebbc6;
+    font-size: 17px;
+}
+
+.cursor {
+    display: inline-block;
+    width: 10px;
+    height: 20px;
+    background: #00ff9c;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
     }
-
 }
 
 
@@ -206,34 +161,22 @@ header{
    NAVIGATION
 ========================= */
 
-.nav{
-
-    display:flex;
-
-    flex-wrap:wrap;
-
-    gap:10px;
-
-    margin-top:35px;
-
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 35px;
 }
 
-.nav a{
-
-    border:1px solid #26343e;
-
-    padding:8px 14px;
-
-    border-radius:5px;
-
-    font-size:14px;
-
+.nav a {
+    border: 1px solid #26343e;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 14px;
 }
 
-.nav a:hover{
-
-    border-color:#00ff9c;
-
+.nav a:hover {
+    border-color: #00ff9c;
 }
 
 
@@ -241,30 +184,20 @@ header{
    SECTIONS
 ========================= */
 
-section{
-
-    padding:80px 0;
-
-    border-bottom:1px solid #1b2730;
-
+section {
+    padding: 80px 0;
+    border-bottom: 1px solid #1b2730;
 }
 
-.section-title{
-
-    color:#00ff9c;
-
-    font-size:27px;
-
-    margin-bottom:35px;
-
+.section-title {
+    color: #00ff9c;
+    font-size: 27px;
+    margin-bottom: 35px;
 }
 
-.section-title::before{
-
-    content:"$ ";
-
-    color:#ffffff;
-
+.section-title::before {
+    content: "$ ";
+    color: #ffffff;
 }
 
 
@@ -272,16 +205,11 @@ section{
    ABOUT
 ========================= */
 
-.about{
-
-    max-width:950px;
-
-    font-family:Arial,sans-serif;
-
-    font-size:17px;
-
-    color:#c2ccd5;
-
+.about {
+    max-width: 950px;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: #c2ccd5;
 }
 
 
@@ -289,38 +217,24 @@ section{
    SKILLS
 ========================= */
 
-.skills{
-
-    display:flex;
-
-    flex-wrap:wrap;
-
-    gap:10px;
-
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.skill{
-
-    border:1px solid #26343e;
-
-    padding:8px 15px;
-
-    border-radius:20px;
-
-    color:#00ff9c;
-
-    background:#0c1117;
-
-    transition:.3s;
-
+.skill {
+    border: 1px solid #26343e;
+    padding: 8px 15px;
+    border-radius: 20px;
+    color: #00ff9c;
+    background: #0c1117;
+    transition: 0.3s;
 }
 
-.skill:hover{
-
-    transform:translateY(-3px);
-
-    border-color:#00ff9c;
-
+.skill:hover {
+    transform: translateY(-3px);
+    border-color: #00ff9c;
 }
 
 
@@ -328,53 +242,33 @@ section{
    CARDS
 ========================= */
 
-.grid{
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(auto-fit,minmax(240px,1fr));
-
-    gap:20px;
-
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
 }
 
-.card{
-
-    background:#0c1117;
-
-    border:1px solid #26343e;
-
-    border-radius:9px;
-
-    padding:25px;
-
-    transition:.3s;
-
+.card {
+    background: #0c1117;
+    border: 1px solid #26343e;
+    border-radius: 9px;
+    padding: 25px;
+    transition: 0.3s;
 }
 
-.card:hover{
-
-    transform:translateY(-5px);
-
-    border-color:#00ff9c;
-
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00ff9c;
 }
 
-.card h3{
-
-    color:#ffffff;
-
-    margin-bottom:10px;
-
+.card h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
 }
 
-.card p{
-
-    color:#8f9ca7;
-
-    font-family:Arial,sans-serif;
-
+.card p {
+    color: #8f9ca7;
+    font-family: Arial, sans-serif;
 }
 
 
@@ -382,44 +276,29 @@ section{
    EXPERIENCE
 ========================= */
 
-.timeline{
-
-    border-left:2px solid #00ff9c;
-
-    padding-left:28px;
-
+.timeline {
+    border-left: 2px solid #00ff9c;
+    padding-left: 28px;
 }
 
-.timeline-item{
-
-    margin-bottom:40px;
-
+.timeline-item {
+    margin-bottom: 40px;
 }
 
-.timeline-item h3{
-
-    color:#ffffff;
-
-    font-size:20px;
-
+.timeline-item h3 {
+    color: #ffffff;
+    font-size: 20px;
 }
 
-.timeline-item span{
-
-    color:#00ff9c;
-
-    font-size:14px;
-
+.timeline-item span {
+    color: #00ff9c;
+    font-size: 14px;
 }
 
-.timeline-item p{
-
-    color:#9ba8b3;
-
-    font-family:Arial,sans-serif;
-
-    margin-top:8px;
-
+.timeline-item p {
+    color: #9ba8b3;
+    font-family: Arial, sans-serif;
+    margin-top: 8px;
 }
 
 
@@ -427,59 +306,36 @@ section{
    CERTIFICATIONS
 ========================= */
 
-.badges-area{
-
-    border:1px dashed #26343e;
-
-    border-radius:10px;
-
-    padding:45px;
-
-    text-align:center;
-
-    background:#0c1117;
-
+.badges-area {
+    border: 1px dashed #26343e;
+    border-radius: 10px;
+    padding: 45px;
+    text-align: center;
+    background: #0c1117;
 }
 
-.badges-area h3{
-
-    color:#ffffff;
-
-    margin-bottom:10px;
-
+.badges-area h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
 }
 
-.badges-area p{
-
-    color:#7f8c97;
-
-    font-family:Arial,sans-serif;
-
+.badges-area p {
+    color: #7f8c97;
+    font-family: Arial, sans-serif;
 }
 
-.badges-placeholder{
-
-    margin-top:25px;
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(auto-fit,minmax(170px,1fr));
-
-    gap:15px;
-
+.badges-placeholder {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
 }
 
-.badge-placeholder{
-
-    border:1px solid #26343e;
-
-    border-radius:8px;
-
-    padding:25px 10px;
-
-    color:#56636e;
-
+.badge-placeholder {
+    border: 1px solid #26343e;
+    border-radius: 8px;
+    padding: 25px 10px;
+    color: #56636e;
 }
 
 
@@ -487,28 +343,18 @@ section{
    PROJECTS
 ========================= */
 
-.project{
-
-    min-height:190px;
-
+.project {
+    min-height: 190px;
 }
 
-.project-tag{
-
-    display:inline-block;
-
-    margin-top:15px;
-
-    padding:5px 10px;
-
-    border:1px solid #26343e;
-
-    border-radius:4px;
-
-    color:#00ff9c;
-
-    font-size:12px;
-
+.project-tag {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 5px 10px;
+    border: 1px solid #26343e;
+    border-radius: 4px;
+    color: #00ff9c;
+    font-size: 12px;
 }
 
 
@@ -516,48 +362,31 @@ section{
    CONTACT
 ========================= */
 
-.contact{
-
-    text-align:center;
-
+.contact {
+    text-align: center;
 }
 
-.contact-text{
-
-    color:#aab5be;
-
-    font-family:Arial,sans-serif;
-
-    margin-bottom:30px;
-
+.contact-text {
+    color: #aab5be;
+    font-family: Arial, sans-serif;
+    margin-bottom: 30px;
 }
 
-.links{
-
-    display:flex;
-
-    justify-content:center;
-
-    flex-wrap:wrap;
-
-    gap:15px;
-
+.links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-.links a{
-
-    border:1px solid #26343e;
-
-    padding:11px 20px;
-
-    border-radius:6px;
-
+.links a {
+    border: 1px solid #26343e;
+    padding: 11px 20px;
+    border-radius: 6px;
 }
 
-.links a:hover{
-
-    border-color:#00ff9c;
-
+.links a:hover {
+    border-color: #00ff9c;
 }
 
 
@@ -565,20 +394,14 @@ section{
    FOOTER
 ========================= */
 
-footer{
-
-    padding:40px 0;
-
-    text-align:center;
-
-    color:#596772;
-
+footer {
+    padding: 40px 0;
+    text-align: center;
+    color: #596772;
 }
 
-footer span{
-
-    color:#00ff9c;
-
+footer span {
+    color: #00ff9c;
 }
 
 
@@ -586,30 +409,22 @@ footer span{
    MOBILE
 ========================= */
 
-@media(max-width:700px){
+@media (max-width: 700px) {
 
-    .terminal{
-
-        padding:25px;
-
+    .terminal {
+        padding: 25px;
     }
 
-    .name{
-
-        font-size:36px;
-
+    .name {
+        font-size: 36px;
     }
 
-    .role{
-
-        font-size:17px;
-
+    .role {
+        font-size: 17px;
     }
 
-    section{
-
-        padding:60px 0;
-
+    section {
+        padding: 60px 0;
     }
 
 }
@@ -618,9 +433,7 @@ footer span{
 
 </head>
 
-
 <body>
-
 
 <!-- =========================
      HEADER
@@ -642,13 +455,11 @@ footer span{
 
 </div>
 
-
 <div class="prompt">
 
 admilson@cybersecurity:~$ whoami
 
 </div>
-
 
 <div class="name">
 
@@ -656,13 +467,11 @@ Admilson Santana
 
 </div>
 
-
 <div class="role">
 
 IT Infrastructure | Cybersecurity
 
 </div>
-
 
 <p class="intro">
 
@@ -675,9 +484,7 @@ administração de redes, servidores e soluções corporativas.
 
 </p>
 
-
 <br>
-
 
 <div class="prompt">
 
@@ -686,7 +493,6 @@ admilson@cybersecurity:~$
 <span class="cursor"></span>
 
 </div>
-
 
 <div class="nav">
 
@@ -704,14 +510,11 @@ admilson@cybersecurity:~$
 
 </div>
 
-
 </div>
 
 </div>
 
 </header>
-
-
 
 <!-- =========================
      ABOUT
@@ -726,7 +529,6 @@ admilson@cybersecurity:~$
 about
 
 </h2>
-
 
 <p class="about">
 
@@ -748,8 +550,6 @@ Autolac e 1Doc.
 
 </section>
 
-
-
 <!-- =========================
      SKILLS
 ========================= -->
@@ -763,7 +563,6 @@ Autolac e 1Doc.
 skills
 
 </h2>
-
 
 <div class="skills">
 
@@ -807,8 +606,6 @@ skills
 
 </section>
 
-
-
 <!-- =========================
      EXPERIENCE
 ========================= -->
@@ -823,9 +620,7 @@ experience
 
 </h2>
 
-
 <div class="timeline">
-
 
 <div class="timeline-item">
 
@@ -852,8 +647,6 @@ suporte técnico e gestão de equipes.
 
 </div>
 
-
-
 <div class="timeline-item">
 
 <h3>
@@ -877,8 +670,6 @@ controle de acesso, impressão e soluções corporativas.
 </p>
 
 </div>
-
-
 
 <div class="timeline-item">
 
@@ -904,14 +695,11 @@ corporativos.
 
 </div>
 
-
 </div>
 
 </div>
 
 </section>
-
-
 
 <!-- =========================
      CERTIFICATIONS
@@ -927,7 +715,6 @@ certifications
 
 </h2>
 
-
 <div class="badges-area">
 
 <h3>
@@ -936,16 +723,13 @@ Credly Badges
 
 </h3>
 
-
 <p>
 
 Digital credentials and professional certifications
 
 </p>
 
-
 <div class="badges-placeholder">
-
 
 <div class="badge-placeholder">
 
@@ -957,7 +741,6 @@ BADGE
 
 </div>
 
-
 <div class="badge-placeholder">
 
 BADGE
@@ -967,7 +750,6 @@ BADGE
 02
 
 </div>
-
 
 <div class="badge-placeholder">
 
@@ -979,7 +761,6 @@ BADGE
 
 </div>
 
-
 <div class="badge-placeholder">
 
 BADGE
@@ -989,7 +770,6 @@ BADGE
 04
 
 </div>
-
 
 <div class="badge-placeholder">
 
@@ -1001,7 +781,6 @@ BADGE
 
 </div>
 
-
 <div class="badge-placeholder">
 
 BADGE
@@ -1012,30 +791,25 @@ BADGE
 
 </div>
 
-
 </div>
 
-
 <br>
-
 
 <a
 href="https://www.credly.com/users/admilson-santana-teixeira"
 target="_blank"
+
 >
 
 → View my Credly profile
 
 </a>
 
-
 </div>
 
 </div>
 
 </section>
-
-
 
 <!-- =========================
      TECHNOLOGIES
@@ -1051,9 +825,7 @@ technologies
 
 </h2>
 
-
 <div class="grid">
-
 
 <div class="card">
 
@@ -1073,7 +845,6 @@ administration.
 
 </div>
 
-
 <div class="card">
 
 <h3>
@@ -1090,7 +861,6 @@ switching and network security.
 </p>
 
 </div>
-
 
 <div class="card">
 
@@ -1109,7 +879,6 @@ security assessment and hardening.
 
 </div>
 
-
 <div class="card">
 
 <h3>
@@ -1127,14 +896,11 @@ Zabbix and operational visibility.
 
 </div>
 
-
 </div>
 
 </div>
 
 </section>
-
-
 
 <!-- =========================
      PROJECTS
@@ -1150,9 +916,7 @@ projects
 
 </h2>
 
-
 <div class="grid">
-
 
 <div class="card project">
 
@@ -1178,8 +942,6 @@ WINDOWS
 
 </div>
 
-
-
 <div class="card project">
 
 <h3>
@@ -1203,8 +965,6 @@ NETWORK
 </span>
 
 </div>
-
-
 
 <div class="card project">
 
@@ -1230,8 +990,6 @@ SECURITY
 
 </div>
 
-
-
 <div class="card project">
 
 <h3>
@@ -1255,8 +1013,6 @@ MONITORING
 </span>
 
 </div>
-
-
 
 <div class="card project">
 
@@ -1282,8 +1038,6 @@ SYSTEMS
 
 </div>
 
-
-
 <div class="card project">
 
 <h3>
@@ -1308,14 +1062,11 @@ INFRASTRUCTURE
 
 </div>
 
-
 </div>
 
 </div>
 
 </section>
-
-
 
 <!-- =========================
      CONTACT
@@ -1331,63 +1082,58 @@ contact
 
 </h2>
 
-
 <p class="contact-text">
 
 Let's connect.
 
 </p>
 
-
 <div class="links">
-
 
 <a
 href="https://www.linkedin.com/in/admilsonsantana/"
 target="_blank"
+
 >
 
 LinkedIn
 
 </a>
 
-
 <a
 href="https://github.com/DhimiSantana"
 target="_blank"
+
 >
 
 GitHub
 
 </a>
 
-
 <a
 href="https://www.credly.com/users/admilson-santana-teixeira"
 target="_blank"
+
 >
 
 Credly
 
 </a>
 
-
 <a
 href="mailto:admilsonsantana33@gmail.com"
+
 >
 
 Email
 
 </a>
 
-
 </div>
 
 </div>
 
 </section>
-
-
 
 <!-- =========================
      FOOTER
@@ -1414,7 +1160,6 @@ admilson@cybersecurity:~$ exit
 </div>
 
 </footer>
-
 
 </body>
 
