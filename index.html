@@ -1,1 +1,624 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admilson Santana | IT Infrastructure & Cybersecurity</title>
+
+    <meta name="description" content="Admilson Santana - IT Infrastructure, Cybersecurity, Networks, Windows, Linux, Cisco and Information Technology.">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080b10;
+            color: #d7e0e8;
+            font-family: "Courier New", Courier, monospace;
+            line-height: 1.7;
+        }
+
+        a {
+            color: #00ff9c;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        header {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #1c2830;
+        }
+
+        .terminal {
+            width: 100%;
+            background: #0d1117;
+            border: 1px solid #26323a;
+            border-radius: 10px;
+            padding: 35px;
+            box-shadow: 0 0 35px rgba(0, 255, 156, 0.08);
+        }
+
+        .terminal-header {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 30px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #333;
+        }
+
+        .prompt {
+            color: #00ff9c;
+            margin-bottom: 8px;
+        }
+
+        .name {
+            font-size: 48px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .role {
+            font-size: 22px;
+            color: #00ff9c;
+            margin-bottom: 25px;
+        }
+
+        .description {
+            max-width: 850px;
+            color: #aab7c4;
+            font-size: 16px;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 20px;
+            background: #00ff9c;
+            margin-left: 5px;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        section {
+            padding: 80px 0;
+            border-bottom: 1px solid #1c2830;
+        }
+
+        .section-title {
+            color: #00ff9c;
+            font-size: 26px;
+            margin-bottom: 35px;
+        }
+
+        .section-title::before {
+            content: "$ ";
+            color: #ffffff;
+        }
+
+        .about {
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+            color: #c5ced6;
+            max-width: 900px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: #0d1117;
+            border: 1px solid #26323a;
+            border-radius: 8px;
+            padding: 22px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #00ff9c;
+        }
+
+        .card h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #8f9ca8;
+            font-family: Arial, sans-serif;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            border: 1px solid #26323a;
+            padding: 8px 14px;
+            border-radius: 20px;
+            color: #00ff9c;
+            background: #0d1117;
+        }
+
+        .timeline {
+            border-left: 2px solid #00ff9c;
+            padding-left: 25px;
+        }
+
+        .timeline-item {
+            margin-bottom: 35px;
+        }
+
+        .timeline-item h3 {
+            color: #ffffff;
+        }
+
+        .timeline-item span {
+            color: #00ff9c;
+            font-size: 14px;
+        }
+
+        .timeline-item p {
+            color: #9da9b3;
+            font-family: Arial, sans-serif;
+            margin-top: 8px;
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            color: #687681;
+        }
+
+        .links {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .links a {
+            border: 1px solid #26323a;
+            padding: 10px 18px;
+            border-radius: 5px;
+        }
+
+        .links a:hover {
+            border-color: #00ff9c;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+
+            .terminal {
+                padding: 22px;
+            }
+
+            .name {
+                font-size: 34px;
+            }
+
+            .role {
+                font-size: 17px;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="container">
+
+        <div class="terminal">
+
+            <div class="terminal-header">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+            <div class="prompt">
+                admilson@cybersecurity:~$ whoami
+            </div>
+
+            <div class="name">
+                Admilson Santana
+            </div>
+
+            <div class="role">
+                IT Infrastructure | Cybersecurity
+            </div>
+
+            <p class="description">
+                Profissional de Tecnologia da Informação com experiência em
+                infraestrutura, redes, servidores, segurança da informação,
+                administração de ambientes Windows e Linux e gestão de TI.
+            </p>
+
+            <br>
+
+            <div class="prompt">
+                admilson@cybersecurity:~$ _
+                <span class="cursor"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<section id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">about</h2>
+
+        <p class="about">
+            Profissional de TI com ampla experiência em infraestrutura
+            tecnológica, administração de servidores, redes, segurança da
+            informação e gestão de ambientes corporativos.
+
+            Experiência com Windows Server, Linux, Active Directory,
+            Group Policy, virtualização, redes Cisco, equipamentos Dell,
+            VLANs, firewalls, monitoramento e soluções de segurança.
+
+            Atuação também em implantação e administração de sistemas
+            corporativos, incluindo MV Sistemas, Autolac e 1Doc.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section id="skills">
+
+    <div class="container">
+
+        <h2 class="section-title">skills</h2>
+
+        <div class="skills">
+
+            <span class="skill">Windows Server</span>
+            <span class="skill">Linux</span>
+            <span class="skill">Active Directory</span>
+            <span class="skill">GPO</span>
+            <span class="skill">Cisco</span>
+            <span class="skill">Dell</span>
+            <span class="skill">Hyper-V</span>
+            <span class="skill">VLAN</span>
+            <span class="skill">RADIUS</span>
+            <span class="skill">Firewall</span>
+            <span class="skill">Zabbix</span>
+            <span class="skill">Nmap</span>
+            <span class="skill">Kali Linux</span>
+            <span class="skill">Cybersecurity</span>
+            <span class="skill">Network Security</span>
+            <span class="skill">IT Management</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="experience">
+
+    <div class="container">
+
+        <h2 class="section-title">experience</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <h3>IT Infrastructure & IT Management</h3>
+
+                <span>Infrastructure • Networks • Servers • Security</span>
+
+                <p>
+                    Experiência na administração de ambientes de TI,
+                    infraestrutura de redes, servidores físicos e virtuais,
+                    Active Directory, políticas de grupo, segurança,
+                    suporte técnico e gestão de equipes.
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <h3>Infrastructure Projects</h3>
+
+                <span>Networks • Systems • Technology</span>
+
+                <p>
+                    Participação e liderança em projetos de infraestrutura,
+                    implantação de sistemas, gestão de ativos, redes,
+                    telefonia IP, controle de acesso, impressão e
+                    soluções corporativas.
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <h3>Enterprise Systems</h3>
+
+                <span>MV Sistemas • Autolac • 1Doc</span>
+
+                <p>
+                    Experiência com implantação, administração, suporte
+                    e treinamento de usuários em sistemas corporativos.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="certifications">
+
+    <div class="container">
+
+        <h2 class="section-title">certifications</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Cisco CyberOps Associate</h3>
+                <p>
+                    Cybersecurity Operations
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>CCNA</h3>
+                <p>
+                    Switching, Routing and Wireless Essentials
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Hackers do Bem</h3>
+                <p>
+                    Cybersecurity Training Program
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>OSINT</h3>
+                <p>
+                    Basel Institute on Governance
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cybersecurity</h3>
+                <p>
+                    Pós-graduação em Cybersecurity
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Tecnologia da Informação</h3>
+                <p>
+                    CST em Tecnologia da Informação
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="technologies">
+
+    <div class="container">
+
+        <h2 class="section-title">technologies</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Infrastructure</h3>
+                <p>
+                    Windows Server, Linux, Hyper-V,
+                    Active Directory, GPO and server administration.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Networking</h3>
+                <p>
+                    Cisco, Dell, VLAN, ACL,
+                    RADIUS, switching and network security.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cybersecurity</h3>
+                <p>
+                    Kali Linux, Nmap, OSINT,
+                    security assessment and hardening.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Monitoring</h3>
+                <p>
+                    Infrastructure monitoring,
+                    Zabbix and operational visibility.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="projects">
+
+    <div class="container">
+
+        <h2 class="section-title">projects</h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Cybersecurity Lab</h3>
+
+                <p>
+                    Estudos práticos envolvendo redes,
+                    segurança, Linux, Kali Linux,
+                    reconhecimento e análise de ambientes.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Network Infrastructure</h3>
+
+                <p>
+                    Laboratórios e projetos envolvendo
+                    Cisco, VLANs, switching, ACLs,
+                    servidores e segurança de redes.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Active Directory & GPO</h3>
+
+                <p>
+                    Administração de domínio,
+                    políticas de segurança,
+                    usuários, computadores e hardening.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Monitoring</h3>
+
+                <p>
+                    Estudos e implementação de
+                    monitoramento de infraestrutura
+                    utilizando Zabbix.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            admilson@cybersecurity:~$ exit
+        </p>
+
+        <div class="links">
+
+            <a href="https://www.linkedin.com/in/admilsonsantana/"
+               target="_blank">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/DhimiSantana"
+               target="_blank">
+                GitHub
+            </a>
+
+            <a href="mailto:admilsonsantana33@gmail.com">
+                Email
+            </a>
+
+        </div>
+
+        <br>
+
+        <p>
+            © 2026 Admilson Santana
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
+```
 
